@@ -1,7 +1,7 @@
 {
   "name": "marketie",
-  "version": "0.1.0",
-  "description": "Phòng marketing tự động cho agency: bắt đầu từ phòng Research (thị trường, đối thủ, khách hàng, hiện diện trên AI, sổ bằng chứng).",
+  "version": "0.2.0",
+  "description": "Phòng marketing tự động cho agency: 6 phòng: Research, Định vị & Brand, Chiến lược & Kế hoạch, Content & Kênh, Studio, Đo lường & Đầu tư.",
   "author": { "name": "AnnieBA19" },
   "license": "UNLICENSED"
 }

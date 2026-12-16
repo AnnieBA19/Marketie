@@ -1,23 +1,37 @@
 # Marketie: phòng marketing tự động
 
-Bộ agent + skill cho Claude Code / Cowork để vận hành một phòng marketing làm agency cho nhiều brand. Xây theo từng phòng ban; phòng nào xong và được duyệt mới đưa lên đây.
+Bộ agent + skill cho Claude Code / Cowork để vận hành một phòng marketing làm agency cho nhiều brand. Xây theo từng phòng ban; phòng nào xong và được duyệt mới đưa lên đây. v0.2: đủ 6 phòng, đã chạy thử trọn vòng cho 1 brand giáo dục.
 
 ## Các phòng ban
 | # | Phòng | Trạng thái | Đầu ra chính |
 |---|---|---|---|
 | 1 | **Research** | ✅ v0.1 | Research pack + sổ bằng chứng của brand |
-| 2 | Định vị & Brand | ⏳ | Định vị, brand guideline |
-| 3 | SEO / AEO | ⏳ | Chiến lược và nội dung tìm kiếm |
-| 4 | Content & Social | ⏳ | Lịch nội dung, bài, kịch bản video |
-| 5 | Paid Ads | ⏳ | Kế hoạch và mẫu quảng cáo |
-| 6 | Đo lường | ⏳ | Báo cáo, tối ưu |
+| 2 | **Định vị & Brand** | ✅ v0.1 | Brand book: định vị, trụ thông điệp, giọng nói, nhận diện |
+| 3 | **Chiến lược & Kế hoạch** | ✅ v0.1 | Kế hoạch 90 ngày: mục tiêu, phễu, vai trò kênh, KPI |
+| 4 | **Content & Kênh** | ✅ v0.1 | Cách xây từng kênh, lịch nội dung, nội dung mẫu, brief sản xuất |
+| 5 | **Studio** | ✅ v0.1 | Ảnh (Canva), brief video cho agent dựng, shot list |
+| 6 | **Đo lường & Đầu tư** | ✅ v0.1 | Bảng theo dõi, đề xuất nên rót tiền/công vào đâu (không bắt buộc chạy ads) |
+
+Cách các phòng bàn giao cho nhau: `shared/ban-giao-phong-ban.md`.
+
+```mermaid
+flowchart LR
+  R[1 Research<br/>research-pack] --> B[2 Định vị & Brand<br/>brand-book]
+  B --> P[3 Chiến lược & Kế hoạch<br/>kế hoạch 90 ngày]
+  P --> C[4 Content & Kênh<br/>xây kênh + lịch + brief]
+  C --> S[5 Studio<br/>ảnh, video]
+  S --> H{{Người duyệt rồi mới đăng}}
+  H --> M[6 Đo lường & Đầu tư<br/>số liệu + đề xuất đầu tư]
+  M -. kiểm lại thị trường .-> R
+  M -. sửa kế hoạch quý sau .-> P
+```
 
 ## Cấu trúc
 ```
 CLAUDE.md                 luật chung cho mọi agent (không bịa, nhãn dữ liệu, ranh giới dữ liệu khách, pháp lý VN)
 .claude-plugin/           khai báo plugin để cài vào Claude Code
 agents/                   trưởng phòng của từng phòng ban
-skills/                   kỹ năng; tên skill bắt đầu bằng tên phòng (research-…)
+skills/                   kỹ năng; tên skill bắt đầu bằng việc của phòng (research-…, brand-…, plan-…, content-…, studio-…, measure-…)
 knowledge/                kiến thức nền, chia theo mục ## để agent chỉ đọc phần cần
 shared/                   mẫu và quy tắc dùng chung (hồ sơ brand, quy tắc nguồn)
 templates/                phiếu và mẫu đầu ra
@@ -95,6 +109,8 @@ flowchart LR
 1. Clone repo, mở thư mục bằng Claude Code (hoặc cài như plugin: `.claude-plugin/plugin.json`).
 2. Tạo `clients/<brand>/ho-so-brand.md` từ `shared/mau-ho-so-brand.md`.
 3. Gọi: "Dùng research-lead làm research cho <brand>" hoặc hỏi thẳng "tìm hiểu giúp đối thủ X đang chạy quảng cáo gì".
+4. Làm lần lượt: research xong và duyệt → `brand-lead` → `plan-lead` → `content-lead` → `studio-lead` → `measure-lead`. Mỗi phòng xong thì người duyệt, rồi mới sang phòng sau.
+5. Trước phần thiết kế, xin khách logo và brand guideline; không tự đặt màu.
 
 ## Quy tắc làm việc của repo
 - **Mỗi phòng làm xong và được chị duyệt thì mới đẩy lên GitHub.** Không đẩy bản nháp, không đợi xong hết các phòng.
