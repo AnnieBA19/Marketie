@@ -19,12 +19,15 @@ Tối đa 5 trang cho mỗi đối thủ, tổng ≤ 30 trang. Không cố vào 
 - Mặc định 3–5: **2–3 trực tiếp** (cùng sản phẩm, cùng khách), **1 gián tiếp** (khách có thể chọn thay thế), **1 "đối thủ trên Google/AI"** (ai đang chiếm kết quả khi khách hỏi, dù không bán cùng thứ).
 - Khách đã nêu tên đối thủ thì dùng tên đó trước. Tìm thêm bằng: từ khoá chính của ngành, "X vs", "thay thế X", "học X ở đâu".
 
+## Bước bắt buộc: quét quảng cáo theo NGÀNH, không chỉ theo tên đối thủ
+Mở Meta Ad Library, quốc gia VN, quảng cáo đang chạy, tìm theo **từ khoá ngành** (ví dụ `"business analyst"`, `"khoá học BA"`) chứ không chỉ tên đối thủ đã biết. Đối thủ trên Google và đối thủ trên Facebook thường **khác nhau**: ai đang trả tiền quảng cáo là người đang giành khách trên Facebook, và brand thường không biết hết họ. Ghi lại: số kết quả, danh sách nhà quảng cáo, góc thông điệp lặp lại (= luật chơi). Trang Ad Library cần trình duyệt chạy JavaScript; công cụ chỉ đọc HTML sẽ không thấy gì.
+
 ## Thu thập cho mỗi đối thủ
 | Mục | Lấy ở đâu |
 |---|---|
 | Câu định vị / headline nguyên văn | Trang chủ, bio fanpage, giới thiệu |
 | Sản phẩm + giá | Trang sản phẩm, bài khuyến mãi; không công khai thì ghi `[không công khai]` |
-| Quảng cáo đang chạy | Meta Ad Library (tìm theo tên trang, quốc gia VN), TikTok Creative Center. Ghi: góc thông điệp, offer, định dạng, chạy bao lâu |
+| Quảng cáo đang chạy | Meta Ad Library (quốc gia VN, "Active ads"), TikTok Creative Center. Ghi: góc thông điệp, offer, định dạng, ngày bắt đầu chạy, Library ID |
 | Kênh mạnh | Lượng follow/thành viên, tần suất đăng, kênh nào có tương tác thật |
 | Tài sản tìm kiếm | Họ chiếm từ khoá nào, đăng ở đâu (báo, diễn đàn, viblo…) |
 | Khách chê gì | Review Google Maps, group, forum, bình luận. **Nguyên văn + URL** |

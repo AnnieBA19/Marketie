@@ -24,6 +24,7 @@ Tìm những nơi khách **than phiền, so sánh, tâm sự**, và mang về **
 | Nghề nghiệp / B2B | Tin tuyển dụng (TopCV, ITviec, LinkedIn Jobs), bình luận LinkedIn | Yêu cầu thật của thị trường |
 | Câu khách hỏi máy | Gợi ý Google, "Mọi người cũng hỏi", AnswerThePublic | Câu hỏi cho SEO/AEO |
 
+- **Facebook (nguồn lớn nhất ở VN, nhất là giáo dục):** Meta không cho API đọc group. Cách lấy theo thứ tự ưu tiên: (1) fanpage của chính khách: khách cấp quyền trang qua Meta Business, đọc bài và bình luận qua API; (2) group: khách (admin) xuất hoặc chụp các bài hỏi đáp nhiều tương tác rồi gửi vào `clients/<brand>/research/nguon-khach-gui/`; (3) công cụ social listening trả phí nếu khách có. Không đăng nhập tài khoản cá nhân để cào group.
 - **Review của đối thủ quý hơn review của mình**: review 1 sao của đối thủ là lý do chuyển đổi, nguyên văn.
 - Không vào group kín, không cần đăng nhập. Không thu thập tên, số điện thoại, ảnh của cá nhân (Luật BVDLCN): chỉ ghi nguyên văn câu nói + nguồn + bối cảnh ẩn danh.
 
