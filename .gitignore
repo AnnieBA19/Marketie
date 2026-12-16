@@ -1,0 +1,5 @@
+# Dữ liệu khách không đưa lên repo public. Chỉ giữ ví dụ mẫu.
+clients/*
+!clients/README.md
+!clients/_vi-du/
+.DS_Store
